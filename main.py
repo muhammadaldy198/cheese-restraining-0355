@@ -3,8 +3,8 @@ from pathlib import Path
 # The fridge as family-group-chat snitch: fourth 2 AM opening,
 # and the contents have started organising against the visitor.
 LINE = (
-    "Fourth visit tonight. The cheese has filed a restraining "
-    "order, and frankly, the leftover rice is scared too."
+    "Fourth visit tonight. The cheese just texted the family group chat: "
+    "he is back, hide the good leftovers, lock the door."
 )
 
 
